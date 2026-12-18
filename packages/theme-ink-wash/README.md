@@ -41,7 +41,7 @@ src/images/pattern-ink.svg   可平铺淡墨云纹宣纸底纹（原创 SVG）
 
 ## 使用方式
 
-- **导入主题包**：在仓库根目录执行 `npm run pack:themes` 生成 `dist/ink-wash-v1.0.1.zip`（或使用主题开发包导出 ZIP），在 JLStudio 主窗体右上角主题菜单 →「自定义主题」→「导入主题包」导入；或
+- **导入主题包**：在仓库根目录执行 `npm run pack:themes` 生成 `dist/ink-wash-v1.0.2.zip`（或使用主题开发包导出 ZIP），在 JLStudio 主窗体右上角主题菜单 →「自定义主题」→「导入主题包」导入；或
 - **开发预览**：在主题开发包中执行 `py -3 tools/jltheme.py watch on <本包路径>/src` 实时预览草稿。
 - 主题 id 为 `ink-wash`，npm 包名为 `@jlstudio/theme-ink-wash`，安装后目录为 `%USERPROFILE%\.jlstudio\themes\custom-ink-wash`。
 

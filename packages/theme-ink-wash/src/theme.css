@@ -220,6 +220,58 @@ body {
   color: #1b1e22;
 }
 
+/* 横向空间不足时固定列会浮动（is-fixed-left / is-fixed-right）并覆盖在滚动列数据上：
+   用与页面相同的固定背景图 + 宣纸色遮罩 + 轻微滤镜组成不透明背景层，
+   既遮住下层滚动列文字，又让固定列处背景纹理与页面连续、贴近半透明单元格的观感 */
+.jl-table th.jl-table__cell.is-fixed-left,
+.jl-table th.jl-table__cell.is-fixed-right,
+.jl-table td.jl-table__cell.is-fixed-left,
+.jl-table td.jl-table__cell.is-fixed-right {
+  background-color: transparent;
+}
+
+.jl-table__cell.is-fixed-left::before,
+.jl-table__cell.is-fixed-right::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: -1;
+  background-color: #f1ecdf;
+  background-image:
+    linear-gradient(var(--fixed-cell-tint, rgba(244, 239, 228, 0.84)), var(--fixed-cell-tint, rgba(244, 239, 228, 0.84))),
+    url(IMG_BG_MAIN);
+  background-position: center center, center center;
+  background-size: cover, cover;
+  background-repeat: no-repeat, no-repeat;
+  background-attachment: fixed, fixed;
+  filter: brightness(1.03) saturate(0.92) contrast(0.97);
+  pointer-events: none;
+}
+
+.jl-table__header th.jl-table__cell.is-fixed-left::before,
+.jl-table__header th.jl-table__cell.is-fixed-right::before {
+  --fixed-cell-tint: rgba(230, 224, 211, 0.95);
+  filter: brightness(1.02) saturate(0.96) contrast(0.98);
+}
+
+.jl-table__body tr.jl-table__row--striped td.jl-table__cell.is-fixed-left::before,
+.jl-table__body tr.jl-table__row--striped td.jl-table__cell.is-fixed-right::before {
+  --fixed-cell-tint: rgba(239, 234, 221, 0.88);
+}
+
+.jl-table__body tr.current-row td.jl-table__cell.is-fixed-left::before,
+.jl-table__body tr.current-row td.jl-table__cell.is-fixed-right::before {
+  --fixed-cell-tint: rgba(231, 211, 198, 0.87);
+}
+
+.jl-table__body tr:hover td.jl-table__cell.is-fixed-left::before,
+.jl-table__body tr:hover td.jl-table__cell.is-fixed-right::before {
+  --fixed-cell-tint: rgba(233, 217, 204, 0.86);
+}
+
 .jl-table__row {
   transition: background-color 0.2s;
 }
@@ -518,4 +570,35 @@ body {
 
 .serial-bottom-btns .jl-divider--vertical {
   background-color: rgba(255, 253, 248, 0.30);
+}
+
+/* ---------- 13. 编译输出浮层 ---------- */
+/* 编译输出是覆盖在表单/流程页之上的浮层：用不透明宣纸底色 + 山水背景图遮住下层表单，
+   伪元素承载背景并叠加浅色遮罩与轻微滤镜，使山水更淡、更柔和，接近主页半透明层叠后的观感 */
+.new-compile-container {
+  background-color: #f1ecdf;
+}
+
+.new-compile-container .jl-main {
+  background-color: transparent;
+  background-image: none;
+}
+
+.new-compile-container::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  z-index: -1;
+  background-image:
+    linear-gradient(180deg, rgba(250, 247, 239, 0.58) 0%, rgba(244, 239, 229, 0.56) 55%, rgba(233, 226, 212, 0.62) 100%),
+    url(IMG_BG_MAIN);
+  background-position: center center, center center;
+  background-size: cover, cover;
+  background-repeat: no-repeat, no-repeat;
+  background-attachment: fixed, fixed;
+  filter: brightness(1.06) saturate(0.92) contrast(0.88);
+  pointer-events: none;
 }

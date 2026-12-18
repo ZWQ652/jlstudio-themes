@@ -41,7 +41,7 @@ src/fonts/LICENSE-*.txt                字体授权文件
 ## 导入方式
 
 - **方式一（命令行 / AI 开发流程）**：在主题开发包中执行 `py -3 tools/jltheme.py import <本包路径>/src --overwrite` 导入并切换预览，或使用 `watch on <本包路径>/src` 实时预览；
-- **方式二（导入主题包）**：在仓库根目录执行 `npm run pack:themes` 生成 `dist/anime-sakura-v1.0.1.zip`（或使用主题开发包导出 ZIP），在 JLStudio 主窗体「设置」→「主题」→「导入主题包」导入。
+- **方式二（导入主题包）**：在仓库根目录执行 `npm run pack:themes` 生成 `dist/anime-sakura-v1.0.2.zip`（或使用主题开发包导出 ZIP），在 JLStudio 主窗体「设置」→「主题」→「导入主题包」导入。
 
 主题 id 为 `anime-sakura`，npm 包名为 `@jlstudio/theme-anime-sakura`，安装后目录为 `%USERPROFILE%\.jlstudio\themes\custom-anime-sakura`。
 
