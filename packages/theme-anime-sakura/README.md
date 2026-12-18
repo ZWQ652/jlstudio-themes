@@ -4,9 +4,11 @@
 
 ## 效果预览
 
-| 主界面 | 弹窗 |
+| 主界面 | 新建项目弹窗 |
 | --- | --- |
-| ![主界面截图](screenshots/main.png) | ![弹窗截图](screenshots/dialog.png) |
+| ![主界面截图](screenshots/main.png) | ![新建项目弹窗截图](screenshots/dialog.png) |
+
+![流程编辑页截图](screenshots/flow.png)
 
 ## 特性
 
@@ -24,7 +26,7 @@
 ```
 package.json                 npm 包信息（包名、版本、files）
 README.md                    本说明
-screenshots/                 主题使用截图（main.png 主界面、dialog.png 弹窗）
+screenshots/                 主题使用截图（main.png 主界面、dialog.png 弹窗、flow.png 流程页）
 src/theme.json               主题元信息与文件清单（主题 id：anime-sakura）
 src/tokens.json              变量覆盖（配色 / 字体 / 尺寸）与资源占位注册
 src/theme.css                高级自定义样式（@font-face、背景图、圆角、按钮/表格/弹窗装饰等）

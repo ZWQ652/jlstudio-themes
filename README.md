@@ -23,7 +23,7 @@ jlstudio-themes/
     ├── theme-ink-wash/              水墨丹青主题包（@jlstudio/theme-ink-wash）
     │   ├── package.json
     │   ├── README.md                 主题说明与使用截图
-    │   ├── screenshots/              使用截图（main.png、dialog.png）
+    │   ├── screenshots/              使用截图（main.png 主界面、dialog.png 弹窗、flow.png 流程页）
     │   └── src/                      主题源文件（theme.json / tokens.json / theme.css / images）
     └── theme-anime-sakura/          樱色时光主题包（@jlstudio/theme-anime-sakura）
         ├── package.json
