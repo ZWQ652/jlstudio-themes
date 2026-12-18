@@ -1,0 +1,21 @@
+{
+  "name": "@jlstudio/theme-ink-wash",
+  "version": "1.0.0",
+  "description": "水墨丹青主题：宣纸山水与墨梅背景、半透明墨韵面板、朱砂点缀与高对比度墨色文字，长时间开发更护眼",
+  "license": "MIT",
+  "author": "JLStudio Theme Kit",
+  "keywords": [
+    "jlstudio",
+    "jlstudio-theme",
+    "theme",
+    "ink-wash",
+    "水墨"
+  ],
+  "files": [
+    "src",
+    "screenshots"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

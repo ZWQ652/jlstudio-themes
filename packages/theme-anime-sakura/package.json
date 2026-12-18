@@ -1,0 +1,22 @@
+{
+  "name": "@jlstudio/theme-anime-sakura",
+  "version": "1.0.0",
+  "description": "二次元樱色主题：主窗体与弹窗背景图、半透明毛玻璃面板、霞鹜文楷 + 得意黑字体、圆润间距与樱色点缀",
+  "license": "MIT",
+  "author": "JLStudio Theme Kit",
+  "keywords": [
+    "jlstudio",
+    "jlstudio-theme",
+    "theme",
+    "anime-sakura",
+    "二次元",
+    "樱花"
+  ],
+  "files": [
+    "src",
+    "screenshots"
+  ],
+  "publishConfig": {
+    "access": "public"
+  }
+}

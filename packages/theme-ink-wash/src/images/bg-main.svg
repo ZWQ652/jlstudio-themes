@@ -1,0 +1,293 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1600" height="1000" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="paper" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f8f4ea"/>
+      <stop offset="0.5" stop-color="#f3eee2"/>
+      <stop offset="1" stop-color="#ece6d7"/>
+    </linearGradient>
+    <radialGradient id="paperGlow" cx="0.42" cy="0.36" r="0.72">
+      <stop offset="0" stop-color="#fbf8f0" stop-opacity="0.85"/>
+      <stop offset="0.6" stop-color="#f6f2e8" stop-opacity="0.25"/>
+      <stop offset="1" stop-color="#e8e1d0" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="fiber" width="173" height="167" patternUnits="userSpaceOnUse">
+      <g fill="none" stroke="#7d7463" stroke-width="0.7" stroke-linecap="round" stroke-opacity="0.16">
+        <path d="M14 22 q 24 -8 52 -4"/>
+        <path d="M92 48 q 20 7 44 2"/>
+        <path d="M120 104 q 18 -9 42 -6"/>
+        <path d="M22 118 q 16 9 38 5"/>
+        <path d="M56 144 q 22 -6 46 -1"/>
+        <path d="M104 152 q 16 5 34 1"/>
+        <path d="M148 30 q 8 14 5 30"/>
+        <path d="M40 72 q 4 12 1 26"/>
+      </g>
+      <g fill="#7d7463" fill-opacity="0.14">
+        <circle cx="34" cy="52" r="0.9"/>
+        <circle cx="132" cy="74" r="1"/>
+        <circle cx="78" cy="108" r="0.8"/>
+        <circle cx="150" cy="132" r="0.9"/>
+        <circle cx="20" cy="150" r="0.8"/>
+        <circle cx="86" cy="20" r="0.7"/>
+        <circle cx="164" cy="90" r="0.8"/>
+      </g>
+    </pattern>
+    <radialGradient id="sun" cx="0.5" cy="0.5" r="0.5">
+      <stop offset="0" stop-color="#b23a28" stop-opacity="0.30"/>
+      <stop offset="0.62" stop-color="#b23a28" stop-opacity="0.22"/>
+      <stop offset="1" stop-color="#b23a28" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="farInk" gradientUnits="userSpaceOnUse" x1="0" y1="380" x2="0" y2="820">
+      <stop offset="0" stop-color="#49545f" stop-opacity="0.34"/>
+      <stop offset="0.42" stop-color="#4d5863" stop-opacity="0.22"/>
+      <stop offset="0.8" stop-color="#525c66" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#525c66" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="farInkLeft" gradientUnits="userSpaceOnUse" x1="0" y1="520" x2="0" y2="760">
+      <stop offset="0" stop-color="#52606c" stop-opacity="0.26"/>
+      <stop offset="0.55" stop-color="#56636e" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#56636e" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="midInkRight" gradientUnits="userSpaceOnUse" x1="0" y1="620" x2="0" y2="1000">
+      <stop offset="0" stop-color="#1e2329" stop-opacity="0.50"/>
+      <stop offset="0.38" stop-color="#232930" stop-opacity="0.34"/>
+      <stop offset="0.78" stop-color="#272c33" stop-opacity="0.14"/>
+      <stop offset="1" stop-color="#272c33" stop-opacity="0.03"/>
+    </linearGradient>
+    <linearGradient id="midInkLeft" gradientUnits="userSpaceOnUse" x1="0" y1="730" x2="0" y2="1010">
+      <stop offset="0" stop-color="#20252b" stop-opacity="0.44"/>
+      <stop offset="0.5" stop-color="#252b32" stop-opacity="0.24"/>
+      <stop offset="1" stop-color="#272d34" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="nearInk" gradientUnits="userSpaceOnUse" x1="0" y1="820" x2="0" y2="1010">
+      <stop offset="0" stop-color="#1b1f24" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#1b1f24" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="mistBand" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f8f4ea" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#f8f4ea" stop-opacity="0.82"/>
+      <stop offset="1" stop-color="#f8f4ea" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="mistBandSoft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f6f2e8" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#f6f2e8" stop-opacity="0.62"/>
+      <stop offset="1" stop-color="#f6f2e8" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="vignette" cx="0.5" cy="0.44" r="0.78">
+      <stop offset="0" stop-color="#6f6654" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#6f6654" stop-opacity="0"/>
+      <stop offset="1" stop-color="#6f6654" stop-opacity="0.15"/>
+    </radialGradient>
+    <g id="blossom">
+      <circle cx="0" cy="-5.4" r="4.1" fill="#a83226"/>
+      <circle cx="5.1" cy="-1.7" r="4.1" fill="#a83226"/>
+      <circle cx="3.2" cy="4.4" r="4.1" fill="#a83226"/>
+      <circle cx="-3.2" cy="4.4" r="4.1" fill="#a83226"/>
+      <circle cx="-5.1" cy="-1.7" r="4.1" fill="#a83226"/>
+      <circle cx="0" cy="0" r="1.9" fill="#5e1a14"/>
+    </g>
+  </defs>
+
+  <!-- 宣纸底 -->
+  <rect width="1600" height="1000" fill="url(#paper)"/>
+  <rect width="1600" height="1000" fill="url(#paperGlow)"/>
+  <rect width="1600" height="1000" fill="url(#fiber)"/>
+
+  <!-- 淡朱日 -->
+  <circle cx="1178" cy="252" r="88" fill="url(#sun)"/>
+
+  <!-- 远山（右） -->
+  <path d="M 560 730 C 640 676 700 612 776 602 C 836 594 872 540 946 506 C 1006 478 1050 512 1104 478 C 1152 447 1200 412 1262 432 C 1312 448 1352 424 1412 448 C 1476 474 1530 452 1600 468 L 1600 800 L 560 800 Z" fill="url(#farInk)"/>
+  <!-- 远山（左） -->
+  <path d="M -40 712 C 40 654 92 606 162 618 C 222 628 260 572 330 550 C 392 530 434 578 494 598 C 548 616 590 646 648 694 L 648 800 L -40 800 Z" fill="url(#farInkLeft)"/>
+
+  <!-- 山间雾带一 -->
+  <rect x="0" y="606" width="1600" height="150" fill="url(#mistBand)"/>
+
+  <!-- 远山皴擦与层次（右） -->
+  <g fill="none" stroke="#3a444e" stroke-linecap="round" stroke-opacity="0.16">
+    <path d="M 946 506 C 972 520 1000 540 1032 562" stroke-width="2.2"/>
+    <path d="M 1104 478 C 1132 493 1160 516 1188 548" stroke-width="2.4"/>
+    <path d="M 1262 432 C 1290 448 1322 470 1352 498" stroke-width="2.2"/>
+    <path d="M 1412 448 C 1440 462 1468 482 1500 506" stroke-width="2"/>
+    <path d="M 776 602 C 800 612 822 630 844 652" stroke-width="1.8"/>
+  </g>
+
+  <!-- 中景山（右，墨色更重） -->
+  <path d="M 880 910 C 944 850 1008 806 1070 748 C 1112 708 1150 664 1204 642 C 1248 624 1282 662 1332 692 C 1384 722 1432 682 1494 652 C 1546 626 1584 642 1624 662 L 1624 1010 L 880 1010 Z" fill="url(#midInkRight)"/>
+  <!-- 中景山（左） -->
+  <path d="M -20 1010 L -20 936 C 40 884 92 850 152 802 C 202 762 242 780 292 802 C 342 824 382 792 432 822 C 474 846 506 884 548 924 L 560 1010 Z" fill="url(#midInkLeft)"/>
+
+  <!-- 中景山皴笔（右） -->
+  <g fill="none" stroke="#14181c" stroke-linecap="round" stroke-opacity="0.22">
+    <path d="M 1204 644 C 1224 676 1242 706 1250 744" stroke-width="2.4"/>
+    <path d="M 1240 650 C 1262 682 1280 720 1288 760" stroke-width="1.8"/>
+    <path d="M 1332 692 C 1358 720 1376 752 1390 790" stroke-width="2.2"/>
+    <path d="M 1362 702 C 1392 730 1414 766 1430 802" stroke-width="1.6"/>
+    <path d="M 1494 654 C 1508 688 1520 726 1524 768" stroke-width="2.4"/>
+    <path d="M 1526 650 C 1548 686 1560 728 1566 772" stroke-width="1.8"/>
+    <path d="M 1108 726 C 1136 746 1160 778 1174 814" stroke-width="1.8"/>
+    <path d="M 1010 804 C 1038 826 1060 858 1072 892" stroke-width="1.6"/>
+    <path d="M 1588 690 C 1600 722 1608 760 1610 800" stroke-width="1.6"/>
+  </g>
+  <!-- 中景山皴笔（左） -->
+  <g fill="none" stroke="#14181c" stroke-linecap="round" stroke-opacity="0.20">
+    <path d="M 152 804 C 162 838 172 872 174 906" stroke-width="2.2"/>
+    <path d="M 190 786 C 204 820 214 856 218 892" stroke-width="1.6"/>
+    <path d="M 292 804 C 304 836 314 870 318 902" stroke-width="2.2"/>
+    <path d="M 432 824 C 448 856 460 888 468 922" stroke-width="1.8"/>
+    <path d="M 496 880 C 512 904 524 930 532 958" stroke-width="1.6"/>
+  </g>
+
+  <!-- 远山上的小松点景 -->
+  <g fill="#20252b" fill-opacity="0.34">
+    <path d="M 1216 632 l -6 14 l 12 0 z"/>
+    <path d="M 1226 626 l -7 16 l 14 0 z"/>
+    <path d="M 1236 634 l -5 12 l 10 0 z"/>
+    <path d="M 1488 644 l -6 13 l 12 0 z"/>
+    <path d="M 1498 640 l -6 15 l 12 0 z"/>
+    <path d="M 1508 646 l -5 12 l 10 0 z"/>
+  </g>
+
+  <!-- 山间雾带二 -->
+  <rect x="0" y="836" width="1600" height="130" fill="url(#mistBandSoft)"/>
+
+  <!-- 前景左下：坡石 -->
+  <path d="M -20 1010 L -20 922 C 30 904 70 916 104 934 C 140 952 170 944 202 964 C 228 980 252 996 270 1010 Z" fill="url(#nearInk)"/>
+
+  <!-- 前景左下：芦苇 -->
+  <g fill="none" stroke="#1d2126" stroke-linecap="round" stroke-opacity="0.52">
+    <path d="M 132 978 C 136 932 128 898 140 862" stroke-width="2"/>
+    <path d="M 156 982 C 160 940 154 906 168 872" stroke-width="1.8"/>
+    <path d="M 182 978 C 184 942 178 918 190 884" stroke-width="1.7"/>
+    <path d="M 208 982 C 212 946 206 918 220 888" stroke-width="1.8"/>
+    <path d="M 236 986 C 238 954 232 930 246 902" stroke-width="1.6"/>
+    <path d="M 264 988 C 268 962 262 942 276 916" stroke-width="1.6"/>
+    <path d="M 84 980 C 88 948 82 926 92 902" stroke-width="1.6"/>
+    <path d="M 110 982 C 112 954 106 936 118 910" stroke-width="1.5"/>
+  </g>
+  <g fill="none" stroke="#1d2126" stroke-linecap="round" stroke-opacity="0.46">
+    <path d="M 140 862 C 150 856 160 852 172 850" stroke-width="1.5"/>
+    <path d="M 168 872 C 178 868 188 866 200 866" stroke-width="1.4"/>
+    <path d="M 190 884 C 200 880 212 880 224 882" stroke-width="1.4"/>
+    <path d="M 220 888 C 228 884 236 882 246 882" stroke-width="1.3"/>
+    <path d="M 246 902 C 254 898 262 898 270 900" stroke-width="1.3"/>
+    <path d="M 92 902 C 100 898 108 896 116 896" stroke-width="1.3"/>
+    <path d="M 118 910 C 126 906 134 906 142 908" stroke-width="1.2"/>
+    <path d="M 276 916 C 284 914 290 914 296 916" stroke-width="1.2"/>
+  </g>
+
+  <!-- 前景左下：扁舟与渔翁 -->
+  <g>
+    <path d="M 352 874 Q 420 896 492 870 L 478 890 Q 420 906 366 890 Z" fill="#1b1f24" fill-opacity="0.62"/>
+    <path d="M 410 846 L 430 846 L 420 832 Z" fill="#1b1f24" fill-opacity="0.68"/>
+    <path d="M 414 848 L 426 848 L 428 876 L 412 876 Z" fill="#1b1f24" fill-opacity="0.62"/>
+    <path d="M 424 852 Q 458 838 490 812" fill="none" stroke="#1b1f24" stroke-width="1.6" stroke-linecap="round" stroke-opacity="0.6"/>
+    <path d="M 490 812 L 493 856" fill="none" stroke="#1b1f24" stroke-width="0.9" stroke-linecap="round" stroke-opacity="0.4"/>
+    <path d="M 388 902 Q 420 910 452 902" fill="none" stroke="#3d4751" stroke-width="1.4" stroke-linecap="round" stroke-opacity="0.34"/>
+    <path d="M 400 920 Q 424 926 448 920" fill="none" stroke="#3d4751" stroke-width="1.2" stroke-linecap="round" stroke-opacity="0.26"/>
+    <path d="M 380 936 Q 402 942 424 936" fill="none" stroke="#3d4751" stroke-width="1.1" stroke-linecap="round" stroke-opacity="0.2"/>
+  </g>
+
+  <!-- 前景右下：斜松 -->
+  <g>
+    <path d="M 1566 1010 C 1540 922 1516 848 1478 776 C 1458 738 1430 706 1394 684 C 1406 712 1428 742 1448 780 C 1482 846 1504 922 1528 1010 Z" fill="#1a1e23" fill-opacity="0.56"/>
+    <g fill="none" stroke="#1a1e23" stroke-linecap="round" stroke-opacity="0.55">
+      <path d="M 1478 776 C 1446 760 1412 752 1374 752" stroke-width="5"/>
+      <path d="M 1452 742 C 1420 716 1388 702 1350 696" stroke-width="4.4"/>
+      <path d="M 1428 712 C 1420 684 1404 660 1380 640" stroke-width="3.8"/>
+      <path d="M 1508 870 C 1474 852 1438 846 1398 850" stroke-width="4.6"/>
+      <path d="M 1528 930 C 1560 914 1584 908 1610 906" stroke-width="4"/>
+      <path d="M 1420 720 C 1444 700 1470 694 1500 694" stroke-width="3.4"/>
+    </g>
+    <!-- 松针团 -->
+    <g fill="none" stroke="#1a1e23" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.58">
+      <g transform="translate(1374 752)">
+        <path d="M 0 0 L -22 -10"/><path d="M 0 0 L -20 4"/><path d="M 0 0 L -14 -18"/>
+        <path d="M 0 0 L -26 10"/><path d="M 0 0 L -8 8"/><path d="M 0 0 L 2 -20"/>
+        <path d="M 0 0 L -2 20"/><path d="M 0 0 L 14 -12"/><path d="M 0 0 L 16 6"/>
+      </g>
+      <g transform="translate(1350 696)">
+        <path d="M 0 0 L -22 -10"/><path d="M 0 0 L -20 4"/><path d="M 0 0 L -14 -18"/>
+        <path d="M 0 0 L -26 10"/><path d="M 0 0 L 2 -20"/><path d="M 0 0 L 16 6"/>
+        <path d="M 0 0 L 14 -12"/>
+      </g>
+      <g transform="translate(1380 640)">
+        <path d="M 0 0 L -20 -12"/><path d="M 0 0 L -18 2"/><path d="M 0 0 L -4 -22"/>
+        <path d="M 0 0 L 14 -14"/><path d="M 0 0 L 18 0"/><path d="M 0 0 L 6 16"/>
+        <path d="M 0 0 L -8 16"/>
+      </g>
+      <g transform="translate(1398 850)">
+        <path d="M 0 0 L -24 -8"/><path d="M 0 0 L -22 6"/><path d="M 0 0 L -12 -20"/>
+        <path d="M 0 0 L -4 20"/><path d="M 0 0 L 14 -12"/><path d="M 0 0 L 18 4"/>
+      </g>
+      <g transform="translate(1500 694)">
+        <path d="M 0 0 L -18 -12"/><path d="M 0 0 L -8 -22"/><path d="M 0 0 L 10 -18"/>
+        <path d="M 0 0 L 22 -6"/><path d="M 0 0 L 18 8"/><path d="M 0 0 L -16 4"/>
+      </g>
+      <g transform="translate(1610 906)">
+        <path d="M 0 0 L -22 -8"/><path d="M 0 0 L -20 6"/><path d="M 0 0 L -10 -20"/>
+        <path d="M 0 0 L 16 -12"/><path d="M 0 0 L -6 20"/>
+      </g>
+    </g>
+  </g>
+
+  <!-- 左上：墨竹折枝 -->
+  <g>
+    <path d="M -12 168 C 26 152 58 132 96 110" fill="none" stroke="#23272c" stroke-width="2.6" stroke-linecap="round" stroke-opacity="0.55"/>
+    <path d="M 34 146 C 60 152 82 164 102 182" fill="none" stroke="#23272c" stroke-width="1.8" stroke-linecap="round" stroke-opacity="0.46"/>
+    <g fill="#20252a" fill-opacity="0.46">
+      <path d="M 96 110 C 118 96 144 94 166 102 C 142 108 118 114 98 118 Z"/>
+      <path d="M 90 112 C 104 128 112 148 110 170 C 100 150 92 130 84 116 Z"/>
+      <path d="M 102 180 C 124 178 146 186 162 200 C 140 198 116 194 98 188 Z"/>
+      <path d="M 70 128 C 86 144 92 164 88 184 C 78 164 70 146 62 132 Z"/>
+    </g>
+  </g>
+
+  <!-- 右上：墨梅 -->
+  <g fill="none" stroke="#22262b" stroke-linecap="round" stroke-opacity="0.74">
+    <path d="M 1624 26 C 1548 46 1502 36 1450 62 C 1410 82 1370 74 1330 96 C 1290 118 1260 112 1220 138" stroke-width="5.6"/>
+    <path d="M 1450 62 C 1430 90 1410 100 1392 128" stroke-width="2.6"/>
+    <path d="M 1370 76 C 1352 52 1326 44 1300 40" stroke-width="2.4"/>
+    <path d="M 1330 96 C 1300 80 1270 82 1240 70" stroke-width="2.2"/>
+    <path d="M 1410 110 C 1436 132 1452 152 1462 178" stroke-width="2.2"/>
+    <path d="M 1270 118 C 1246 142 1226 154 1200 160" stroke-width="2"/>
+    <path d="M 1496 48 C 1470 30 1444 26 1420 30" stroke-width="2"/>
+  </g>
+  <g>
+    <use xlink:href="#blossom" transform="translate(1450 64) scale(1.05)"/>
+    <use xlink:href="#blossom" transform="translate(1392 124) scale(1)"/>
+    <use xlink:href="#blossom" transform="translate(1330 96) scale(1.12)"/>
+    <use xlink:href="#blossom" transform="translate(1300 42) scale(0.95)"/>
+    <use xlink:href="#blossom" transform="translate(1240 70) scale(1)"/>
+    <use xlink:href="#blossom" transform="translate(1258 116) scale(0.9)"/>
+    <use xlink:href="#blossom" transform="translate(1462 176) scale(0.95)"/>
+    <use xlink:href="#blossom" transform="translate(1200 160) scale(0.85)"/>
+    <use xlink:href="#blossom" transform="translate(1502 44) scale(0.9)"/>
+    <use xlink:href="#blossom" transform="translate(1420 30) scale(0.8)"/>
+    <circle cx="1364" cy="150" r="3" fill="#a83226" fill-opacity="0.8"/>
+    <circle cx="1292" cy="152" r="2.6" fill="#a83226" fill-opacity="0.75"/>
+    <circle cx="1488" cy="118" r="2.8" fill="#a83226" fill-opacity="0.75"/>
+    <circle cx="1522" cy="68" r="2.4" fill="#a83226" fill-opacity="0.7"/>
+  </g>
+
+  <!-- 飞鸟 -->
+  <g fill="none" stroke="#23272c" stroke-width="2.2" stroke-linecap="round" stroke-opacity="0.52">
+    <path d="M 742 306 q 10 -8 20 0 q 10 -8 20 0"/>
+    <path d="M 800 282 q 9 -7 18 0 q 9 -7 18 0"/>
+    <path d="M 852 318 q 8 -6 16 0 q 8 -6 16 0"/>
+    <path d="M 902 292 q 7 -6 14 0 q 7 -6 14 0"/>
+    <path d="M 946 330 q 6 -5 12 0 q 6 -5 12 0"/>
+    <path d="M 690 340 q 6 -5 12 0 q 6 -5 12 0"/>
+  </g>
+
+  <!-- 朱砂印章 -->
+  <g transform="translate(1498 896)" opacity="0.82">
+    <rect width="56" height="56" rx="5" fill="#a52a1f"/>
+    <rect x="4" y="4" width="48" height="48" rx="3" fill="none" stroke="#f8f2e4" stroke-width="1.6" stroke-opacity="0.72"/>
+    <text x="28" y="40" text-anchor="middle" font-family="KaiTi, STKaiti, 'Noto Serif SC', SimSun, serif" font-size="34" font-weight="700" fill="#f8f2e4">墨</text>
+  </g>
+
+  <!-- 暗角 -->
+  <rect width="1600" height="1000" fill="url(#vignette)"/>
+</svg>

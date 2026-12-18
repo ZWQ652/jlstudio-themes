@@ -1,0 +1,23 @@
+{
+  "name": "jlstudio-themes",
+  "version": "1.0.0",
+  "private": true,
+  "description": "JLStudio 官方自定义主题库（npm workspaces monorepo）",
+  "license": "MIT",
+  "author": "JLStudio",
+  "keywords": [
+    "jlstudio",
+    "jlstudio-theme",
+    "theme"
+  ],
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "validate": "node scripts/validate-themes.mjs",
+    "pack:themes": "node scripts/pack-themes.mjs"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

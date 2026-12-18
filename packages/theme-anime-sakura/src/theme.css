@@ -1,0 +1,406 @@
+/* ============================================================
+   樱色时光主题（custom-anime-sakura）
+   仅在本主题激活时注入，配合 tokens.json 的变量覆盖使用
+   ============================================================ */
+
+/* ---------- 1. 字体：霞鹜文楷（正文） + 得意黑（标题） ---------- */
+@font-face {
+  font-family: "LXGW WenKai Screen";
+  src: url(FONT_BODY) format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Smiley Sans Oblique";
+  src: url(FONT_TITLE) format("woff2");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* ---------- 2. 主窗体背景图 ---------- */
+html {
+  background-color: #ffe9f2;
+}
+
+body {
+  background-color: #ffe9f2;
+  background-image:
+    linear-gradient(180deg, rgba(255, 246, 251, 0.10) 0%, rgba(255, 214, 236, 0.14) 58%, rgba(206, 216, 255, 0.20) 100%),
+    url(IMG_BG_MAIN);
+  background-position: center center, center 34%;
+  background-size: cover, cover;
+  background-repeat: no-repeat, no-repeat;
+  background-attachment: fixed, fixed;
+  -webkit-font-smoothing: antialiased;
+  letter-spacing: 0.2px;
+}
+
+/* ---------- 3. 顶栏：毛玻璃 + 樱瓣图案 + 品牌字 ---------- */
+/* 注意：CEF / Chromium 89 在 Windows 下启用背景模糊滤镜（毛玻璃）会导致整窗文字发虚，
+   这里用半透明渐变与高光描边模拟磨砂玻璃质感，不使用背景模糊滤镜。 */
+.jl-header {
+  box-shadow: 0 4px 18px rgba(190, 76, 138, 0.10), inset 0 -1px 0 rgba(232, 93, 154, 0.22);
+}
+
+.top-menu-container,
+.top-menu-sub,
+.top-menu-sub .jl-menu {
+  background-image: url(IMG_PATTERN);
+  background-repeat: repeat;
+  background-size: 200px 200px;
+}
+
+.top-menu-container .top-menu-title label,
+.top-menu-container label.top-menu-title {
+  font-family: var(--jl-font-family-title);
+  font-size: 23px;
+  font-weight: 500;
+  letter-spacing: 1.5px;
+  background-image: linear-gradient(120deg, #d94a86 0%, #b06ce0 55%, #6f9df5 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+  padding-left: 12px;
+  padding-right: 26px;
+}
+
+/* 顶部主导航：胶囊式圆角标签 */
+.top-menu-items .jl-menu.jl-menu--horizontal {
+  height: 100%;
+  -webkit-box-align: center;
+  -ms-flex-align: center;
+  align-items: center;
+}
+
+.top-menu-items .jl-menu.jl-menu--horizontal > .jl-menu-item,
+.top-menu-items .jl-menu.jl-menu--horizontal > .jl-submenu .jl-submenu__title {
+  height: 34px;
+  line-height: 34px;
+  margin: 0 2px;
+  padding: 0 12px;
+  border-radius: 12px;
+  border-bottom: 0;
+  font-family: var(--jl-font-family-base);
+  font-weight: 600;
+  transition: background-color 0.2s ease, color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.top-menu-items .jl-menu.jl-menu--horizontal > .jl-menu-item.is-active,
+.top-menu-items .jl-menu.jl-menu--horizontal > .jl-submenu.is-active > .jl-submenu__title {
+  background-color: transparent;
+  background-image: linear-gradient(135deg, rgba(255, 150, 196, 0.94) 0%, rgba(196, 166, 255, 0.90) 100%);
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(232, 93, 154, 0.28);
+}
+
+.top-menu-items .jl-menu.jl-menu--horizontal > .jl-menu-item:hover,
+.top-menu-items .jl-menu.jl-menu--horizontal > .jl-submenu .jl-submenu__title:hover {
+  background-color: rgba(255, 196, 224, 0.40);
+  color: #b83a72;
+}
+
+.top-menu-items .jl-menu.jl-menu--horizontal > .jl-menu-item.is-active:hover,
+.top-menu-items .jl-menu.jl-menu--horizontal > .jl-submenu.is-active > .jl-submenu__title:hover {
+  background-color: transparent;
+  background-image: linear-gradient(135deg, rgba(255, 136, 188, 0.96) 0%, rgba(184, 152, 255, 0.94) 100%);
+  color: #ffffff;
+}
+
+.top-menu-items .jl-menu.jl-menu--horizontal > .jl-menu-item.is-active .svg-icon,
+.top-menu-items .jl-menu.jl-menu--horizontal > .jl-submenu.is-active > .jl-submenu__title .svg-icon {
+  color: #ffffff;
+}
+
+.top-menu-container .dropdown-trigger-link {
+  color: #6a4f7c;
+  font-weight: 500;
+}
+
+/* 二级菜单 */
+.top-menu-sub .jl-menu.jl-menu--horizontal > .jl-menu-item,
+.top-menu-sub .jl-menu.jl-menu--horizontal > .jl-submenu .jl-submenu__title {
+  height: 36px;
+  line-height: 36px;
+  border-radius: 10px;
+  margin-top: 3px;
+}
+
+.top-menu-sub .jl-menu.jl-menu--horizontal > .jl-menu-item.is-active:not(:hover),
+.top-menu-sub .jl-menu.jl-menu--horizontal > .jl-submenu.is-active > .jl-submenu__title:not(:hover) {
+  background-color: rgba(255, 214, 236, 0.50);
+  color: #b83a72;
+  box-shadow: inset 0 -2px 0 #e85d9a;
+}
+
+.top-menu-sub .jl-menu.jl-menu--horizontal > .jl-menu-item:hover,
+.top-menu-sub .jl-menu.jl-menu--horizontal > .jl-submenu .jl-submenu__title:hover {
+  background-color: rgba(255, 196, 224, 0.45);
+  color: #b83a72;
+}
+
+/* 窗口控制按钮 */
+.window_size_btns .jl-button--text:hover {
+  background-color: rgba(255, 196, 224, 0.45);
+  border-radius: 10px;
+}
+
+/* ---------- 4. 主内容区：半透明卡片 + 毛玻璃 ---------- */
+.project-group-container {
+  border-radius: 18px !important;
+  background-image: url(IMG_PATTERN);
+  background-repeat: repeat;
+  background-size: 220px 220px;
+  box-shadow: 0 10px 30px rgba(190, 76, 138, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+}
+
+/* ---------- 5. 弹窗：自带插画背景 + 半透明磨砂 + 圆角 ---------- */
+.jl-dialog__mask {
+  background: rgba(58, 42, 77, 0.32);
+}
+
+.jl-dialog {
+  background-color: rgba(255, 250, 253, 0.82);
+  background-image:
+    linear-gradient(145deg, rgba(255, 250, 253, 0.84) 0%, rgba(255, 238, 247, 0.76) 52%, rgba(236, 242, 255, 0.70) 100%),
+    url(IMG_BG_DIALOG);
+  background-position: center center, 42% 22%;
+  background-size: cover, cover;
+  background-repeat: no-repeat, no-repeat;
+  border: 1px solid rgba(255, 255, 255, 0.72);
+  border-radius: 18px;
+  box-shadow: 0 18px 48px rgba(176, 70, 128, 0.26), 0 4px 14px rgba(176, 70, 128, 0.14);
+}
+
+.jl-dialog__header {
+  background-color: transparent;
+  background-image:
+    linear-gradient(90deg, rgba(255, 168, 208, 0.42) 0%, rgba(255, 220, 238, 0.26) 50%, rgba(190, 208, 255, 0.36) 100%),
+    url(IMG_PATTERN);
+  background-size: cover, 180px 180px;
+  background-repeat: no-repeat, repeat;
+  box-shadow: inset 0 -1px 0 rgba(232, 93, 154, 0.16);
+}
+
+.jl-dialog__title-text {
+  font-family: var(--jl-font-family-title);
+  font-weight: 500;
+  letter-spacing: 1px;
+  color: #b83a72;
+}
+
+.jl-dialog__title-text::before {
+  content: "✿";
+  margin-right: 8px;
+  color: #ff9ec7;
+  font-family: "LXGW WenKai Screen", "Segoe UI Symbol", sans-serif;
+  font-size: 0.9em;
+}
+
+.jl-dialog__icon-btn {
+  border-radius: 8px;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.jl-dialog__icon-btn:hover {
+  background-color: rgba(255, 196, 224, 0.45);
+}
+
+.jl-message-box.jl-dialog {
+  background-image:
+    linear-gradient(150deg, rgba(255, 252, 254, 0.90) 0%, rgba(255, 242, 249, 0.84) 60%, rgba(240, 244, 255, 0.80) 100%),
+    url(IMG_BG_DIALOG);
+  background-position: center center, 60% 26%;
+}
+
+.jl-message-box__title {
+  font-family: var(--jl-font-family-title);
+  letter-spacing: 0.8px;
+  color: #b83a72;
+}
+
+/* ---------- 6. 浮层 / 下拉 / 通知 ---------- */
+.jl-dropdown-menu {
+  border-radius: 12px;
+}
+
+.jl-dropdown-menu__item {
+  border-radius: 8px;
+  margin: 0 6px;
+}
+
+.jl-select-dropdown {
+  border-radius: 12px;
+}
+
+.jl-select-dropdown__item {
+  border-radius: 8px;
+  margin: 0 6px;
+  transition: background-color 0.15s, color 0.15s;
+}
+
+.jl-select-dropdown__item.hover,
+.jl-select-dropdown__item:hover {
+  background-color: rgba(255, 196, 224, 0.42);
+}
+
+/* ---------- 7. 按钮 ---------- */
+.jl-button {
+  border-radius: 10px;
+  transition: background-color 0.2s, border-color 0.2s, box-shadow 0.2s, color 0.2s, transform 0.12s;
+}
+
+.jl-button--mini {
+  border-radius: 8px;
+}
+
+.jl-button--primary:not(.is-disabled):not(.is-plain) {
+  background-image: linear-gradient(135deg, #ff8fbf 0%, #e85d9a 58%, #b58cff 130%);
+  border-color: transparent;
+  color: #ffffff;
+  box-shadow: 0 4px 12px rgba(232, 93, 154, 0.26);
+}
+
+.jl-button--primary:not(.is-disabled):not(.is-plain):hover,
+.jl-button--primary:not(.is-disabled):not(.is-plain):focus {
+  background-color: transparent;
+  background-image: linear-gradient(135deg, #ffa2ca 0%, #f06ba4 58%, #c5a4ff 130%);
+  border-color: transparent;
+  color: #ffffff;
+}
+
+.jl-button--primary:not(.is-disabled):not(.is-plain):active {
+  background-color: transparent;
+  background-image: linear-gradient(135deg, #f07eb2 0%, #d64a8a 58%, #a27df0 130%);
+  transform: translateY(1px);
+}
+
+.jl-button--default:not(.is-disabled):not(.is-plain):hover,
+.jl-button--default:not(.is-disabled):not(.is-plain):focus {
+  box-shadow: 0 2px 8px rgba(232, 93, 154, 0.16);
+}
+
+.jl-button--text:not(.is-disabled) {
+  color: #c93f78;
+}
+
+.jl-button--text:not(.is-disabled):hover {
+  color: #e85d9a;
+}
+
+/* ---------- 8. 输入框 / 选择器 ---------- */
+.jl-input__inner,
+.jl-textarea__inner {
+  transition: border-color 0.2s, box-shadow 0.2s, background-color 0.2s;
+}
+
+.jl-input__inner:focus,
+.jl-textarea__inner:focus {
+  border-color: #e85d9a;
+  box-shadow: 0 0 0 3px rgba(232, 93, 154, 0.14);
+}
+
+/* ---------- 9. 表格 ---------- */
+.jl-table__header .jl-table__cell .cell {
+  font-family: var(--jl-font-family-title);
+  font-weight: 500;
+  letter-spacing: 0.6px;
+  color: #9a3a70;
+}
+
+.jl-table__row {
+  transition: background-color 0.2s;
+}
+
+/* 间距基准调大后可视行数不变：单元格上下留白略收紧，保证默认每页 9 行完整显示 */
+.jl-table .jl-table__cell {
+  padding-top: var(--jl-space-2-5);
+  padding-bottom: var(--jl-space-2-5);
+}
+
+.jl-table .my_link {
+  color: #c93f78;
+  text-decoration-color: rgba(232, 93, 154, 0.45);
+}
+
+.jl-table .my_link:hover {
+  color: #e85d9a;
+  opacity: 1;
+}
+
+/* ---------- 10. 标签页 / 分页 ---------- */
+.jl-tabs__item {
+  font-weight: 500;
+  transition: color 0.2s, background-color 0.2s;
+}
+
+.jl-tabs__item.is-active {
+  color: #c93f78;
+  font-weight: 600;
+}
+
+.jl-tabs__item:hover {
+  color: #e85d9a;
+}
+
+.jl-tabs__active-bar {
+  background-color: #e85d9a;
+  border-radius: 3px;
+}
+
+.jl-tabs--left .jl-tabs__item.is-active {
+  background: linear-gradient(90deg, rgba(255, 196, 224, 0.45), rgba(255, 255, 255, 0.05));
+  border-radius: 10px;
+}
+
+.jl-pagination .btn-next,
+.jl-pagination .btn-prev,
+.jl-pagination .jl-pager li,
+.jl-pagination .jl-pagination__item {
+  border-radius: 8px;
+}
+
+.jl-pagination .jl-pager li.number {
+  transition: background-color 0.2s, color 0.2s, box-shadow 0.2s;
+}
+
+.jl-pagination .jl-pager li.number:hover {
+  color: #c93f78;
+  background-color: rgba(255, 214, 236, 0.60);
+}
+
+.jl-pagination .jl-pager li.number.active {
+  background-color: transparent;
+  background-image: linear-gradient(135deg, #ff8fbf 0%, #e85d9a 100%);
+  color: #ffffff;
+  box-shadow: 0 2px 8px rgba(232, 93, 154, 0.30);
+}
+
+/* ---------- 11. 底部工具栏 ---------- */
+.p_bottom_tool.bottom-tool {
+  box-shadow: 0 -2px 12px rgba(74, 56, 112, 0.18);
+}
+
+/* ---------- 12. 细节修饰 ---------- */
+.jl-dialog__header .jl-dialog__icon-btn {
+  color: #7a5a86;
+}
+
+.jl-dialog__header .jl-dialog__icon-btn:hover {
+  color: #e85d9a;
+}
+
+.jl-scrollbar__thumb {
+  border-radius: 6px;
+}
+
+.jl-tag {
+  border-radius: 8px;
+}
+
+.jl-card {
+  border-radius: 14px;
+}

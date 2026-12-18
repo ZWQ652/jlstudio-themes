@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="240" height="240" viewBox="0 0 240 240">
+  <!-- 宣纸纤维与淡墨云纹（平铺底纹） -->
+  <g fill="none" stroke="#6f6654" stroke-linecap="round" stroke-opacity="0.09">
+    <path d="M 24 38 q 18 -7 40 -3" stroke-width="0.9"/>
+    <path d="M 138 28 q 14 6 32 2" stroke-width="0.8"/>
+    <path d="M 188 92 q 14 -6 30 -4" stroke-width="0.8"/>
+    <path d="M 52 118 q 12 7 30 4" stroke-width="0.9"/>
+    <path d="M 112 156 q 16 -5 34 -1" stroke-width="0.8"/>
+    <path d="M 36 196 q 16 6 36 2" stroke-width="0.9"/>
+    <path d="M 156 206 q 12 -5 26 -2" stroke-width="0.8"/>
+    <path d="M 208 162 q 6 10 4 22" stroke-width="0.8"/>
+    <path d="M 82 76 q 3 10 1 20" stroke-width="0.8"/>
+  </g>
+  <g fill="#6f6654" fill-opacity="0.085">
+    <circle cx="62" cy="30" r="1"/>
+    <circle cx="176" cy="54" r="1.1"/>
+    <circle cx="102" cy="102" r="0.9"/>
+    <circle cx="212" cy="126" r="1"/>
+    <circle cx="30" cy="158" r="0.9"/>
+    <circle cx="130" cy="188" r="1"/>
+    <circle cx="196" cy="228" r="0.8"/>
+    <circle cx="74" cy="226" r="0.8"/>
+  </g>
+  <!-- 淡墨云纹 -->
+  <g fill="none" stroke="#3f454d" stroke-linecap="round" stroke-opacity="0.055">
+    <path d="M 96 64 q 10 -12 20 0 q 10 -9 20 0" stroke-width="1.6"/>
+    <path d="M 186 134 q 9 -11 18 0 q 9 -8 18 0" stroke-width="1.5"/>
+    <path d="M 40 176 q 9 -10 18 0 q 9 -8 18 0" stroke-width="1.4"/>
+    <path d="M 138 224 q 8 -9 16 0 q 8 -7 16 0" stroke-width="1.3"/>
+    <path d="M 26 88 q 8 -9 16 0" stroke-width="1.3"/>
+  </g>
+</svg>
