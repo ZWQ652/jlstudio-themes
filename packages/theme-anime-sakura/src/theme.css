@@ -384,6 +384,26 @@ body {
   box-shadow: 0 -2px 12px rgba(74, 56, 112, 0.18);
 }
 
+/* 串口工具底部工具栏：与主题底部工具栏同色，保持白字高对比度 */
+.serial-bottom-btns {
+  background-color: var(--jl-color-bottom-tool-bg);
+  color: var(--jl-color-text-inverse);
+}
+
+.serial-bottom-btns .jl-button--text:not(.is-disabled) {
+  color: var(--jl-color-text-inverse);
+}
+
+.serial-bottom-btns .jl-button--text:not(.is-disabled):hover,
+.serial-bottom-btns .jl-button--text:not(.is-disabled):focus,
+.serial-bottom-btns .jl-button--text:not(.is-disabled):active {
+  color: #ffe1f0;
+}
+
+.serial-bottom-btns .jl-divider--vertical {
+  background-color: rgba(255, 236, 246, 0.34);
+}
+
 /* ---------- 12. 细节修饰 ---------- */
 .jl-dialog__header .jl-dialog__icon-btn {
   color: #7a5a86;

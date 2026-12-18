@@ -499,3 +499,23 @@ body {
 .p_bottom_tool.bottom-tool {
   box-shadow: 0 -2px 10px rgba(24, 26, 30, 0.16);
 }
+
+/* 串口工具底部工具栏：与主题底部工具栏同色，保持浅色文字高对比度 */
+.serial-bottom-btns {
+  background-color: var(--jl-color-bottom-tool-bg);
+  color: var(--jl-color-text-inverse);
+}
+
+.serial-bottom-btns .jl-button--text:not(.is-disabled) {
+  color: var(--jl-color-text-inverse);
+}
+
+.serial-bottom-btns .jl-button--text:not(.is-disabled):hover,
+.serial-bottom-btns .jl-button--text:not(.is-disabled):focus,
+.serial-bottom-btns .jl-button--text:not(.is-disabled):active {
+  color: #f5e6c8;
+}
+
+.serial-bottom-btns .jl-divider--vertical {
+  background-color: rgba(255, 253, 248, 0.30);
+}
