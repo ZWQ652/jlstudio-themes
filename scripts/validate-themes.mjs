@@ -2,7 +2,7 @@
 /**
  * 校验 packages/ 下全部 JLStudio 主题子包：
  * - 包结构：package.json、README.md、src/theme.json、src/tokens.json
- * - theme.json / tokens.json 结构（对应主题开发包 theme.schema.json）
+ * - theme.json / tokens.json 结构（与 JLStudio 主题格式规范保持一致）
  * - tokens.json.files 与 theme.css / tokens 中 url(KEY) 占位注册一致、资源文件存在
  * - package.json 与 theme.json 的 id / 版本 / 包名 / 目录名一致性
  *
@@ -20,7 +20,7 @@ const RESOURCE_KEY_PATTERN = /^[A-Z][A-Z0-9_]*$/
 const URL_PLACEHOLDER_PATTERN = /url\(\s*([A-Za-z_][A-Za-z0-9_]*)\s*\)/g
 const FORBIDDEN_TOKEN_VALUE_PATTERN = /[;{}\u0000-\u0008\u000b\u000c\u000e-\u001f]/
 
-const THEME_META_KEYS = ['schema', 'id', 'name', 'base', 'version', 'author', 'description', 'files']
+const THEME_META_KEYS = ['schema', 'id', 'name', 'base', 'version', 'author', 'description', 'files', 'skillVersion', 'appVersion']
 const TOKENS_FILE_KEYS = ['tokens', 'files']
 
 function isPlainObject(value) {
@@ -140,6 +140,8 @@ function validateThemePackage(pkgDir) {
           errors.push(`package.json 版本（${pkg.version}）与 theme.json 版本（${meta.version}）不一致`)
         }
       }
+      if (meta.skillVersion !== undefined && (typeof meta.skillVersion !== 'number' || !Number.isFinite(meta.skillVersion))) errors.push('src/theme.json 的 skillVersion 必须是数字')
+      if (meta.appVersion !== undefined && typeof meta.appVersion !== 'string') errors.push('src/theme.json 的 appVersion 必须是字符串')
       if (typeof meta.name !== 'string' || !meta.name.trim()) errors.push('src/theme.json 缺少 name')
       if (meta.base !== 'light' && meta.base !== 'dark') errors.push('src/theme.json 的 base 必须为 "light" 或 "dark"')
       if (!isPlainObject(meta.files)) {

@@ -35,7 +35,7 @@ jlstudio-themes/
 ## 使用主题
 
 - **导入主题包**：在仓库根目录执行 `npm run pack:themes`，在 `dist/` 下生成 `<主题id>-v<版本>.zip`；在 JLStudio 主窗体右上角主题菜单 →「自定义主题」→「导入主题包」选择对应的 ZIP 导入。
-- **命令行 / AI 开发流程**：使用主题开发包（含 `tools/jltheme.py`）执行 `py -3 tools/jltheme.py import <本仓库>/packages/theme-<id>/src --overwrite` 导入并切换预览，或使用 `watch on <目录>` 实时预览。
+- **命令行 / AI 开发流程**：使用 JLStudio 自动维护的 CDP 主题工具（`%USERPROFILE%\.jlstudio\skills\theme\tools\jltheme.py`）执行 `py -3 "%USERPROFILE%\.jlstudio\skills\theme\tools\jltheme.py" import <本仓库>/packages/theme-<id>/src --overwrite` 导入并切换预览，或使用 `py -3 "%USERPROFILE%\.jlstudio\skills\theme\tools\jltheme.py" watch on <目录>` 实时预览。
 - 主题安装后的目录为 `%USERPROFILE%\.jlstudio\themes\custom-<主题id>`。
 
 ## 开发
@@ -50,7 +50,7 @@ npm run pack:themes    # 将各主题 src/ 打包为 dist/<id>-v<version>.zip
 
 1. 在 `packages/theme-<id>/` 下新建主题包（目录名与 `src/theme.json` 的 `id` 保持一致，即 `theme-<id>`）；
 2. 放入 `package.json`（包名 `@jlstudio/theme-<id>`，版本与 `src/theme.json` 的 `version` 保持一致，`files` 包含 `src`、`screenshots`）；
-3. 放入 `README.md`（包含 `screenshots/main.png` 等使用截图）与 `src/`（`theme.json`、`tokens.json`、`theme.css` 及图片/字体资源，规范见主题开发包 `theme.schema.json` 与 `docs/`）；
+3. 放入 `README.md`（包含 `screenshots/main.png` 等使用截图）与 `src/`（`theme.json`、`tokens.json`、`theme.css` 及图片/字体资源，规范见 JLStudio 主题开发包（主题工程）中的 `README.md`、`docs/` 与 `examples/`）；
 4. 运行 `npm run validate` 校验通过后提交。
 
 ## 发布 Release

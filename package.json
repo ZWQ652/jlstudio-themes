@@ -1,6 +1,6 @@
 {
   "name": "jlstudio-themes",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "private": true,
   "description": "JLStudio 官方自定义主题库（npm workspaces monorepo）",
   "license": "MIT",
